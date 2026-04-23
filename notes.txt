@@ -1,0 +1,24 @@
+Hotel Management System
+
+Playlist ---> 
+    https://www.youtube.com/playlist?list=PLm8sgxwSZofeShFFRAfENHymQoKemCGtR
+
+
+Total Videos --------> 27
+Running Video -------> 02
+Time ----------------> 0.00 min
+
+
+Step to create project
+1. composer create-project laravel/laravel <foldername>
+To connect laravel with database 
+1. open xampp
+2. start apache and mysql
+3. open "http://127.0.0.1/dashboard" in website
+4. go to "phpMyAdmin"
+5. database name is "hotel_management"
+6. composer require laravel/jetstream
+7. php artisan jetstream:install livewire
+8. npm install
+9. npm run build
+10. php artisan migrate
